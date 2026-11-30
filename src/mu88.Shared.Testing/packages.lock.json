@@ -46,15 +46,6 @@
         "resolved": "3.0.341",
         "contentHash": "zpogT6IwYBgNRa9+oETzs7aTU6Te3M/Osdkk/HN1TlJTDjz9dZwoUgh/yWqovT3jTofQGGLB1JqEK8I4uA6+yA=="
       },
-      "Microsoft.AspNetCore.WebUtilities": {
-        "type": "Direct",
-        "requested": "[2.3.14, )",
-        "resolved": "2.3.14",
-        "contentHash": "JNxkqDRnjKFmuGNyB8zhWzMEEHpsZM2J2PnXfqzV0NnaJv+ESllCmaguege+NfUAx8h8ywLd2IBYZm0BuFkgjQ==",
-        "dependencies": {
-          "Microsoft.Net.Http.Headers": "2.3.13"
-        }
-      },
       "Microsoft.Playwright": {
         "type": "Direct",
         "requested": "[1.64.1, )",
@@ -171,6 +162,14 @@
         "contentHash": "9ZTQqVIu6gPTcuOzcIPCNU2Ze9owpSqaVDWjEXaKgQGc8Ao7gAoCMZXw2irfbJFzmqVJFcYRwayQK6DaBa4ucg==",
         "dependencies": {
           "Microsoft.AspNetCore.WebUtilities": "2.3.14"
+        }
+      },
+      "Microsoft.AspNetCore.WebUtilities": {
+        "type": "Transitive",
+        "resolved": "2.3.14",
+        "contentHash": "JNxkqDRnjKFmuGNyB8zhWzMEEHpsZM2J2PnXfqzV0NnaJv+ESllCmaguege+NfUAx8h8ywLd2IBYZm0BuFkgjQ==",
+        "dependencies": {
+          "Microsoft.Net.Http.Headers": "2.3.13"
         }
       },
       "Microsoft.Bcl.AsyncInterfaces": {

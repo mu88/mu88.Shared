@@ -52,7 +52,11 @@ public abstract class SystemTestsBase
     [SuppressMessage("IDisposableAnalyzers.Correctness", "IDISP014:Use a single instance of HttpClient", Justification = "A fresh HttpClient is intentionally (re-)created whenever the app's container is (re-)assigned, since its base address depends on the container's mapped port; the previous instance is disposed first.")]
     protected IContainer Container
     {
-        get => _container ?? throw new InvalidOperationException($"{nameof(Container)} must be set (typically right after building and starting the app's container) before calling this method.");
+        get
+        {
+            return _container ?? throw new InvalidOperationException($"{nameof(Container)} must be set (typically right after building and starting the app's container) before calling this method.");
+        }
+
         set
         {
             _container = value;

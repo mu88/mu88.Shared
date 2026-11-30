@@ -23,6 +23,8 @@ dotnet_diagnostic.SA1009.severity = none
 dotnet_diagnostic.SA1101.severity = none
 dotnet_diagnostic.SA1116.severity = none
 dotnet_diagnostic.SA1200.severity = none
+# The public namespace intentionally starts with the lowercase owner name.
+dotnet_diagnostic.SA1300.severity = none
 dotnet_diagnostic.SA1309.severity = none
 dotnet_diagnostic.SA1313.severity = none
 dotnet_diagnostic.SA1413.severity = none
@@ -34,6 +36,11 @@ dotnet_diagnostic.SA1600.severity = none
 dotnet_diagnostic.SA1601.severity = none
 dotnet_diagnostic.SA1602.severity = none
 dotnet_diagnostic.SA1633.severity = none
+
+[tests/Tests/Dtos.cs]
+# Keep the small MSBuild output DTOs together as one test-only schema.
+dotnet_diagnostic.SA1402.severity = none
+dotnet_diagnostic.SA1649.severity = none
 
 [{*.markdown,*.md}]
 max_line_length = 999
