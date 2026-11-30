@@ -85,17 +85,25 @@ public class ServiceCollectionExtensionsTests
     public async Task WebApp_ShouldExposeTraces()
     {
         // Arrange
-        var traces = new Collection<Activity>();
-        var customWebApplicationFactory = new CustomWebApplicationFactory([], [], traces);
+        var traces = new ObservableCollection<Activity>();
+        var traceExported = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);
+        traces.CollectionChanged += (_, eventArgs) =>
+        {
+            if (eventArgs.NewItems?.OfType<Activity>().Any(activity => activity.DisplayName.Contains("/hello", StringComparison.Ordinal)) is true)
+            {
+                traceExported.TrySetResult();
+            }
+        };
+        await using var customWebApplicationFactory = new CustomWebApplicationFactory([], [], traces);
         using var httpClient = customWebApplicationFactory.CreateClient();
 
         // Act
-        (await httpClient.GetAsync("hello")).Should().Be200Ok(); // trigger traces creation
+        (await httpClient.GetAsync("hello", TestContext.CurrentContext.CancellationToken)).Should().Be200Ok();
+        await traceExported.Task.WaitAsync(TimeSpan.FromSeconds(10), TestContext.CurrentContext.CancellationToken);
         customWebApplicationFactory.Services.GetRequiredService<TracerProvider>().ForceFlush();
-        await customWebApplicationFactory.DisposeAsync();
 
         // Assert
-        traces.Should().ContainSingle(a => a.DisplayName.Contains("/hello"));
+        traces.Should().ContainSingle(activity => activity.DisplayName.Contains("/hello", StringComparison.Ordinal));
     }
 
     [Test]
