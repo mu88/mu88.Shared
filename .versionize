@@ -1,3 +1,3 @@
 {
-  "extends": "https://raw.githubusercontent.com/mu88/common/64331fcb11e9aa73b704ed8b0298272ce90658d2/versionize/.versionize"
+  "extends": "https://raw.githubusercontent.com/mu88/common/f49537b10848d62110828abddc65a621d38ed109/versionize/.versionize"
 }
