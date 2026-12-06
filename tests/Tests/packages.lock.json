@@ -25,12 +25,12 @@
       },
       "FluentAssertions.Web.v8": {
         "type": "Direct",
-        "requested": "[3.0.4, )",
-        "resolved": "3.0.4",
-        "contentHash": "2/VqxMHWN1I28dhiL3w5RpZRMU/8PATU3u8y3iZ569RQdUHbWFjb/stP7MwXG1xWliBy5MW2iX0jiw+865gTGw==",
+        "requested": "[3.0.6, )",
+        "resolved": "3.0.6",
+        "contentHash": "tMplrjQYF1pjbk4Gisuu9cZOQ0eSD8KTfxjvPxQnpQdMZkG/Z4CtS+Kxep6SikEndesge9vk7oe+9MPOWzhokw==",
         "dependencies": {
           "FluentAssertions": "8.0.0",
-          "HttpMessageFormatter": "2.0.9",
+          "HttpMessageFormatter": "2.0.10",
           "Microsoft.AspNetCore.WebUtilities": "2.3.14"
         }
       },
@@ -96,9 +96,9 @@
       },
       "Testcontainers": {
         "type": "Direct",
-        "requested": "[4.16.0, )",
-        "resolved": "4.16.0",
-        "contentHash": "JmMUZk6ZXQovbGQjaMB+YxOR0PbJTdYjOYjRcrm5LrA2dhLVMuCbhVGGunzCGIQfFMUB5Lno2LPOHMMuaGmuIg==",
+        "requested": "[4.17.0, )",
+        "resolved": "4.17.0",
+        "contentHash": "yXAdoZ3dcrg84Iy05X10qRfz8EO35tpSmI1kK91Qe32MNz0DyPuSbiCi33i5AvSbYMET9HxBw32UuHJHSSK49A==",
         "dependencies": {
           "Docker.DotNet.Enhanced": "4.3.3",
           "Docker.DotNet.Enhanced.X509": "4.3.3",
@@ -170,8 +170,8 @@
       },
       "HttpMessageFormatter": {
         "type": "Transitive",
-        "resolved": "2.0.9",
-        "contentHash": "9ZTQqVIu6gPTcuOzcIPCNU2Ze9owpSqaVDWjEXaKgQGc8Ao7gAoCMZXw2irfbJFzmqVJFcYRwayQK6DaBa4ucg==",
+        "resolved": "2.0.10",
+        "contentHash": "1Js+khAahghTaqugWB1jnclgP8nUwGLl5hNjaBWrKCCY4bJGXF4xunN2dxYtqrQCJ3PgKr45bGgqgCZ4G+DC2g==",
         "dependencies": {
           "Microsoft.AspNetCore.WebUtilities": "2.3.14"
         }
@@ -541,7 +541,7 @@
         "type": "Project",
         "dependencies": {
           "IDisposableAnalyzers": "[4.0.8, )",
-          "Meziantou.Analyzer": "[3.0.341, )",
+          "Meziantou.Analyzer": "[3.0.342, )",
           "Microsoft.Extensions.Diagnostics.HealthChecks.Common": "[11.0.0, )",
           "OpenTelemetry.Exporter.OpenTelemetryProtocol": "[1.21.0, )",
           "OpenTelemetry.Extensions.Hosting": "[1.21.0, )",
@@ -559,14 +559,14 @@
           "CliWrap": "[3.10.5, )",
           "Docker.DotNet": "[3.125.15, )",
           "FluentAssertions": "[8.11.0, )",
-          "FluentAssertions.Web.v8": "[3.0.4, )",
+          "FluentAssertions.Web.v8": "[3.0.6, )",
           "IDisposableAnalyzers": "[4.0.8, )",
-          "Meziantou.Analyzer": "[3.0.341, )",
-          "Microsoft.Playwright": "[1.64.1, )",
+          "Meziantou.Analyzer": "[3.0.342, )",
+          "Microsoft.Playwright": "[1.65.1, )",
           "NUnit": "[5.0.0, )",
           "StyleCop.Analyzers": "[1.3.180, )",
-          "Testcontainers": "[4.16.0, )",
-          "Testcontainers.Playwright": "[4.16.0, )"
+          "Testcontainers": "[4.17.0, )",
+          "Testcontainers.Playwright": "[4.17.0, )"
         }
       },
       "IDisposableAnalyzers": {
@@ -577,9 +577,9 @@
       },
       "Meziantou.Analyzer": {
         "type": "CentralTransitive",
-        "requested": "[3.0.341, )",
-        "resolved": "3.0.341",
-        "contentHash": "zpogT6IwYBgNRa9+oETzs7aTU6Te3M/Osdkk/HN1TlJTDjz9dZwoUgh/yWqovT3jTofQGGLB1JqEK8I4uA6+yA=="
+        "requested": "[3.0.342, )",
+        "resolved": "3.0.342",
+        "contentHash": "g8p2VDRGOui0eTVEOG0MOS6ib4IPNVDwSSier3o95S1xeJltMF8ntpuBWzzmn6A6Y5a0VcEmeGkrMLNXPs/QeQ=="
       },
       "Microsoft.AspNetCore.OpenApi": {
         "type": "CentralTransitive",
@@ -608,9 +608,9 @@
       },
       "Microsoft.Playwright": {
         "type": "CentralTransitive",
-        "requested": "[1.64.1, )",
-        "resolved": "1.64.1",
-        "contentHash": "DO8plHiCCUS/54XZxhsuzGtxI4RkyJ/5XOlVFoT0A0K1jNYdGhntry36ivkPjcCbv0uz6P/PmJ35gUgnAYGbiw==",
+        "requested": "[1.65.1, )",
+        "resolved": "1.65.1",
+        "contentHash": "xJ9Imv5+05KULm2wQPS2w4gVAHg5eByo0P8KixryyE7XpVL8xmuQcvzCqQTYPpJoQLLgpRwe7LibfF1mIBHL1g==",
         "dependencies": {
           "Microsoft.Bcl.AsyncInterfaces": "6.0.0"
         }
@@ -687,11 +687,11 @@
       },
       "Testcontainers.Playwright": {
         "type": "CentralTransitive",
-        "requested": "[4.16.0, )",
-        "resolved": "4.16.0",
-        "contentHash": "G4i3xvy2IRUawZJ/SPjZtS6Ruxu4PoNFXoQk3UFEQyaoyd7fmZh3d30Eh3HDG2Bcc7+4+8w8zKeg4JD997Xy9w==",
+        "requested": "[4.17.0, )",
+        "resolved": "4.17.0",
+        "contentHash": "Sm6R1VoVOpgTAoBij7CfAAKdG15Msm5nVyNGx+u0RXOS4rDMJWz95BbvyPtMhZxidWfW1HiwM3AMva4Mvz8mig==",
         "dependencies": {
-          "Testcontainers": "4.16.0"
+          "Testcontainers": "4.17.0"
         }
       }
     }
