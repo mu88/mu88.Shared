@@ -25,13 +25,13 @@
       },
       "FluentAssertions.Web.v8": {
         "type": "Direct",
-        "requested": "[3.0.6, )",
-        "resolved": "3.0.6",
-        "contentHash": "tMplrjQYF1pjbk4Gisuu9cZOQ0eSD8KTfxjvPxQnpQdMZkG/Z4CtS+Kxep6SikEndesge9vk7oe+9MPOWzhokw==",
+        "requested": "[4.0.0, )",
+        "resolved": "4.0.0",
+        "contentHash": "PI7oIOYpEQpCrr9aTHahLd+n98FToNQU4LRVcPS15xUvkw5Rs9S6Y8icyp3gMDuJxPzeVjly1AROYrcRXcqmcQ==",
         "dependencies": {
           "FluentAssertions": "8.0.0",
-          "HttpMessageFormatter": "2.0.10",
-          "Microsoft.AspNetCore.WebUtilities": "2.3.14"
+          "HttpMessageFormatter": "2.0.11",
+          "Microsoft.AspNetCore.WebUtilities": "2.3.15"
         }
       },
       "IDisposableAnalyzers": {
@@ -158,18 +158,18 @@
       },
       "HttpMessageFormatter": {
         "type": "Transitive",
-        "resolved": "2.0.10",
-        "contentHash": "1Js+khAahghTaqugWB1jnclgP8nUwGLl5hNjaBWrKCCY4bJGXF4xunN2dxYtqrQCJ3PgKr45bGgqgCZ4G+DC2g==",
+        "resolved": "2.0.11",
+        "contentHash": "Kx+42OKIxr2K6n/kLbVgTsMnRGH4HenFvabp3wIcUXtdlyL8K0xlwjuswtTTImNyUNmE040EWdXHWuCrFLccGw==",
         "dependencies": {
-          "Microsoft.AspNetCore.WebUtilities": "2.3.14"
+          "Microsoft.AspNetCore.WebUtilities": "2.3.15"
         }
       },
       "Microsoft.AspNetCore.WebUtilities": {
         "type": "Transitive",
-        "resolved": "2.3.14",
-        "contentHash": "JNxkqDRnjKFmuGNyB8zhWzMEEHpsZM2J2PnXfqzV0NnaJv+ESllCmaguege+NfUAx8h8ywLd2IBYZm0BuFkgjQ==",
+        "resolved": "2.3.15",
+        "contentHash": "lq6Hqj65n3rboYu3WwOuJOScfTKppQNZNNKOxUa/Gzlt5OM8MOFG2zvIWIjFjDnfzRv7LbejmqBOB+MO+xlTQA==",
         "dependencies": {
-          "Microsoft.Net.Http.Headers": "2.3.13"
+          "Microsoft.Net.Http.Headers": "2.3.14"
         }
       },
       "Microsoft.Bcl.AsyncInterfaces": {
@@ -179,8 +179,8 @@
       },
       "Microsoft.Net.Http.Headers": {
         "type": "Transitive",
-        "resolved": "2.3.13",
-        "contentHash": "ZS+MoHIJ+p1Z/gWDeOr22/q/Ys7PXkCP+RPfz2qiH9mFgUmXaL0LQoilD5sbfa0fgOS9uYKl/kWUnPfOblzQOg=="
+        "resolved": "2.3.14",
+        "contentHash": "sQSeH/noFADyP7/WIdOHevM0GOkkxzqkqVw48E1u8mi6kUL5qWDfJ3vY/VY3TWutYRKGGYDH+a5fL89ey2ZWrg=="
       },
       "Newtonsoft.Json": {
         "type": "Transitive",
