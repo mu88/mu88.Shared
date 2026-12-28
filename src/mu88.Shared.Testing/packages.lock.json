@@ -4,9 +4,9 @@
     "net11.0": {
       "CliWrap": {
         "type": "Direct",
-        "requested": "[3.10.5, )",
-        "resolved": "3.10.5",
-        "contentHash": "L5SghZThsAVhV8ucwwW5FLMzKj1Ps57JB8DM2bEjpBNTyGi1EDjDO7Mi39Yx1FoXM2fZ1l9j39xqlPsZI1QCJQ=="
+        "requested": "[3.12.0, )",
+        "resolved": "3.12.0",
+        "contentHash": "1nP3DbZV71dsmwEICkv4B+JVaXIcWKba82RDT4/zmYQw5887anaYv4elXwqQUgjvaz+dFimsao0suJRSpqk3qw=="
       },
       "Docker.DotNet": {
         "type": "Direct",
@@ -42,15 +42,15 @@
       },
       "Meziantou.Analyzer": {
         "type": "Direct",
-        "requested": "[3.0.344, )",
-        "resolved": "3.0.344",
-        "contentHash": "SoujFQ4sDV+tx0NzVKq6mfjpguPJHySmylKoSJvh/FlHc38Dd4R43a9kNF1zH8inxtB40pzkbgUuk5Sk2l3PWA=="
+        "requested": "[3.0.355, )",
+        "resolved": "3.0.355",
+        "contentHash": "MVFGOHOsHCqPPp3Bzmkzrp36/fNQFzl7Sz6Dt5BXGlLa1vWsSMxxJNn981pzY3mJT/H9NbpOHPA+mZXzsCcv5Q=="
       },
       "Microsoft.Playwright": {
         "type": "Direct",
-        "requested": "[1.65.2, )",
-        "resolved": "1.65.2",
-        "contentHash": "kbjxVCf6p+ZBILrCq/mW4crhEQ+fNA0FCg9C6YF2RhqZ3l2CsX3eVSx2xd5WFP3FSXUHRMzlrhGEIYd6hkWyLg==",
+        "requested": "[1.66.0, )",
+        "resolved": "1.66.0",
+        "contentHash": "XDuj4zJk3x5wzchcZdH1EYPUNUFALgQSnJTeyCU9Sp0JIqd+dtDh3/CI3zciRHeP+o209i1/M7SMqEjY1FvTnQ==",
         "dependencies": {
           "Microsoft.Bcl.AsyncInterfaces": "6.0.0"
         }
